@@ -52,10 +52,10 @@ export const siteConfig = {
     logoDarkUrl: localAsset('brand/byteshark_graphic_logo_dark_navy.png'),
   },
   links: {
-    mainSite: 'https://byteshark-dev.github.io/',
-    catalog: 'https://byteshark-dev.github.io/demos/',
+    mainSite: 'https://byteshark.app/',
+    catalog: 'https://byteshark.app/demos/',
     github: 'https://github.com/byteshark-dev',
-    email: 'mailto:byteshark098@gmail.com',
+    email: 'mailto:contacto@byteshark.app',
   },
   contact: {
     whatsappPhone,
