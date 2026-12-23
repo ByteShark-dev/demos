@@ -19,6 +19,12 @@ function RouteEffects() {
   const location = useLocation();
 
   useEffect(() => {
+    // El catálogo es una página pública; las empresas ficticias de demo no se indexan.
+    const catalog = location.pathname === '/';
+    const robots = document.querySelector('meta[name="robots"]');
+    const canonical = document.querySelector('link[rel="canonical"]');
+    if (robots) robots.content = catalog ? 'index, follow' : 'noindex, follow';
+    if (canonical) canonical.href = 'https://byteshark.app/demos/' + (catalog ? '' : location.pathname.slice(1).replace(/\/?$/, '/'));
     window.scrollTo({ top: 0, behavior: 'auto' });
   }, [location.pathname]);
 
