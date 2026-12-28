@@ -47,7 +47,8 @@ Flujo recomendado:
 
 - `vite.config.js` usa `base: "/demos/"`.
 - El router usa `BrowserRouter` con `basename="/demos"`.
-- `public/404.html` agrega el fallback necesario para acceso directo y refresh en rutas de GitHub Pages.
+- El paso `postbuild` genera una entrada HTML por cada demo catalogada, con canonical propia y `noindex, follow` desde el HTML inicial. Las rutas existentes responden 200 al abrirlas o recargarlas directamente; el catálogo sigue siendo indexable. El script comprueba que catálogo y router estén sincronizados.
+- `public/404.html` se conserva como fallback para rutas no generadas; no se convierte una ruta inexistente en 200.
 
 ## Rutas incluidas
 
