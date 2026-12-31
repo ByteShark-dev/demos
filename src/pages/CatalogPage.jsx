@@ -24,7 +24,7 @@ export function CatalogPage() {
             target="_blank"
           >
             <picture className="demo-corporate-catalog">
-              <source media="(min-width: 900px)" srcSet={siteConfig.brand.horizontalWhite}/>
+              <source media="(min-width: 360px)" srcSet={siteConfig.brand.horizontalWhite}/>
               <img alt="ByteShark" src={siteConfig.brand.compactWhite}/>
             </picture>
           </a>
