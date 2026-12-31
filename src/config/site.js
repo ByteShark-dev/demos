@@ -47,9 +47,13 @@ export const siteConfig = {
   routerBase: '/demos',
   brand: {
     name: 'ByteShark',
-    tagline: 'Software para la siguiente era',
+    tagline: 'Software creado para la próxima era',
     logoUrl: localAsset('brand/byteshark_graphic_logo.png'),
     logoDarkUrl: localAsset('brand/byteshark_graphic_logo_dark_navy.png'),
+    compactWhite: localAsset('brand/byteshark-v2-white.svg'),
+    compactNavy: localAsset('brand/byteshark-v2-navy.svg'),
+    horizontalWhite: localAsset('brand/byteshark-v3-es-white.svg'),
+    horizontalNavy: localAsset('brand/byteshark-v3-es-navy.svg'),
   },
   links: {
     mainSite: 'https://byteshark.app/',

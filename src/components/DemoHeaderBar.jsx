@@ -18,7 +18,7 @@ export function DemoHeaderBar({
   };
   const resolvedLogoTone = logoTone ?? (tone === 'warm' ? 'dark' : 'light');
   const logoUrl =
-    resolvedLogoTone === 'dark' ? siteConfig.brand.logoDarkUrl : siteConfig.brand.logoUrl;
+    resolvedLogoTone === 'dark' ? siteConfig.brand.compactNavy : siteConfig.brand.compactWhite;
 
   return (
     <header className={`demo-header-bar demo-header-bar--${tone} sticky top-0 z-50 ${className}`.trim()}>
@@ -29,19 +29,10 @@ export function DemoHeaderBar({
           rel="noreferrer"
           target="_blank"
         >
-          <img
-            alt="ByteShark"
-            className="h-10 w-10 object-contain"
-            height="40"
-            src={logoUrl}
-            width="40"
-          />
           <div className="min-w-0">
-            <p className="demo-header-bar__title font-headline text-lg font-bold tracking-tight">
-              {siteConfig.brand.name}
-            </p>
+            <img alt="ByteShark" className="demo-corporate-compact" src={logoUrl}/>
             <p className="demo-header-bar__subtitle text-xs uppercase tracking-[0.18em]">
-              Catalogo de demos
+              Catálogo de demos
             </p>
           </div>
         </a>

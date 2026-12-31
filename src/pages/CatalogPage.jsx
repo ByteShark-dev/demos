@@ -15,7 +15,7 @@ export function CatalogPage() {
         '--accent-surface': 'rgba(30, 90, 168, 0.12)',
       }}
     >
-      <header className="site-navbar sticky top-0 z-50">
+      <header className="site-navbar demo-catalog-header sticky top-0 z-50">
         <div className="section-shell flex items-center justify-between gap-4 py-4">
           <a
             className="flex min-w-0 items-center gap-3 text-on-surface"
@@ -23,19 +23,10 @@ export function CatalogPage() {
             rel="noreferrer"
             target="_blank"
           >
-            <img
-              alt="ByteShark"
-              className="h-10 w-10 object-contain"
-              height="40"
-              src={siteConfig.brand.logoUrl}
-              width="40"
-            />
-            <div className="min-w-0">
-              <p className="font-headline text-lg font-bold tracking-tight">{siteConfig.brand.name}</p>
-              <p className="text-xs uppercase tracking-[0.18em] text-on-surface-variant">
-                Union de demos comerciales
-              </p>
-            </div>
+            <picture className="demo-corporate-catalog">
+              <source media="(min-width: 900px)" srcSet={siteConfig.brand.horizontalWhite}/>
+              <img alt="ByteShark" src={siteConfig.brand.compactWhite}/>
+            </picture>
           </a>
           <div className="flex flex-wrap gap-3">
             <CTAButton href={siteConfig.links.mainSite}>Ir a ByteShark</CTAButton>

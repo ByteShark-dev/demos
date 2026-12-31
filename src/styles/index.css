@@ -1557,3 +1557,13 @@
     }
   }
 }
+
+.demo-corporate-compact{display:block;width:clamp(108px,34vw,154px);height:auto;max-width:100%}.demo-corporate-catalog{display:block;width:clamp(105px,34vw,155px);max-width:100%}.demo-corporate-catalog img{display:block;width:100%;height:auto}@media(min-width:900px){.demo-corporate-catalog{width:260px}}
+
+@media(max-width:640px){
+ .demo-catalog-header .section-shell,.demo-header-bar .section-shell{flex-wrap:wrap;gap:10px}
+ .demo-catalog-header .section-shell>a,.demo-header-bar__brand{flex:0 0 145px;max-width:100%}
+ .demo-corporate-catalog,.demo-corporate-compact{width:145px;max-width:100%}
+ .demo-catalog-header .section-shell>div:last-child,.demo-header-bar .section-shell>div:last-child{flex:1 1 152px;justify-content:flex-end;gap:6px}
+ .demo-catalog-header .cta-primary,.demo-catalog-header .cta-secondary,.demo-header-bar .cta-primary,.demo-header-bar .cta-secondary{font-size:.65rem;padding:9px 12px;min-height:38px;letter-spacing:.08em}
+}
